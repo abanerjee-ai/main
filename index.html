@@ -3,275 +3,217 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Amit Banerjee · Associate Professor, South Asian University</title>
-<meta name="description" content="Amit Banerjee, Associate Professor of Computer Science and Engineering at South Asian University, New Delhi. Research in distributed systems, blockchain, software-defined networks, cloud and edge computing, and IoT.">
+<title>Dr. Amit Banerjee · Associate Professor, Computer Science and Engineering, South Asian University</title>
+<meta name="description" content="Academic profile of Dr. Amit Banerjee, Associate Professor in the Department of Computer Science and Engineering, South Asian University, New Delhi. Research in distributed systems, blockchain, software-defined networks, cloud and edge computing, and IoT.">
 <meta name="author" content="Amit Banerjee">
-<meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0c0e11" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="Amit Banerjee">
-<meta property="og:description" content="Associate Professor, Computer Science and Engineering, South Asian University.">
-<meta property="og:image" content="images/amit-banerjee-256.png">
+<meta property="og:title" content="Dr. Amit Banerjee · South Asian University">
+<meta property="og:description" content="Associate Professor, Department of Computer Science and Engineering, South Asian University, New Delhi.">
+<meta property="og:image" content="images/amit-banerjee-portrait.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script>
   (function () {
-    var t = localStorage.getItem("ab-theme");
+    var t = null;
+    try { t = localStorage.getItem("ab-theme"); } catch (e) {}
     if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
     document.documentElement.dataset.theme = t;
   })();
 </script>
 <style>
 :root{
-  --bg:#f5f3ee; --bg2:#ecE9e1; --surface:#ffffff; --ink:#12151a; --muted:#5d6472; --line:#e2ded4;
-  --accent:#ff5a1f; --accent-ink:#ffffff; --accent-soft:#ffe6db; --teal:#0f766e; --teal-soft:#d9f0ec;
-  --shadow:0 1px 2px rgba(18,21,26,.04),0 8px 30px rgba(18,21,26,.06);
-  --r:22px; --max:1180px;
-  --display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1c2230; --muted:#5b6474; --line:#e4e1da; --soft:#f3f1ec;
+  --navy:#1f3a5f; --crimson:#8c2131; --gold:#b08a3e;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
   --sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
-  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --max:1160px; --side:290px;
 }
 [data-theme="dark"]{
-  --bg:#0c0e11; --bg2:#12151a; --surface:#15191f; --ink:#eef0f3; --muted:#9aa3b2; --line:#252b34;
-  --accent:#ff6a33; --accent-soft:#3a1f14; --teal:#3cc4b4; --teal-soft:#10302d;
-  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.25);
+  --bg:#11151c; --paper:#171c25; --ink:#e7eaf0; --muted:#9aa3b3; --line:#283041; --soft:#1c2330;
+  --navy:#8fb3e6; --crimson:#e58a97; --gold:#d6b46a;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:96px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
-a{color:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--navy);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--crimson)}
 img{max-width:100%;display:block}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:10px;z-index:100}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:8px 14px;z-index:100}
 .skip:focus{left:8px}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
 
-/* ---------- Nav ---------- */
-.nav{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
-.nav-in{pointer-events:auto;max-width:var(--max);margin:0 auto;display:flex;align-items:center;gap:12px;
-  padding:8px 8px 8px 18px;background:color-mix(in srgb,var(--surface) 78%,transparent);
-  backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);
-  border:1px solid var(--line);border-radius:999px;box-shadow:var(--shadow);width:calc(100% - 32px)}
-.logo{font:800 18px/1 var(--display);text-decoration:none;letter-spacing:-.02em;display:flex;align-items:center;gap:9px;white-space:nowrap}
-.logo i{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px var(--accent-soft)}
-.links{display:flex;gap:2px;margin-left:auto}
-.links a{white-space:nowrap;display:inline-flex;align-items:center;font-size:14px;font-weight:500;text-decoration:none;color:var(--muted);padding:8px 13px;border-radius:999px;transition:.2s}
-.links a:hover{color:var(--ink);background:var(--bg2)}
-.links a.on{color:var(--ink);background:var(--bg2)}
-.links a.lab{color:var(--accent-ink);background:var(--ink)}
-[data-theme="dark"] .links a.lab{color:#0c0e11}
-.icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;flex:none}
-.icon-btn svg{width:18px;height:18px}
+/* ---------- Masthead ---------- */
+.uni-bar{background:#1f3a5f;color:#fff;font-size:13px}
+[data-theme="dark"] .uni-bar{background:#0b1a2e;color:#dfe7f3}
+.uni-bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:38px}
+.uni-bar a{color:inherit;text-decoration:none;opacity:.9}
+.uni-bar a:hover{opacity:1;color:inherit;text-decoration:underline}
+.uni-bar .uni{font-family:var(--serif);font-size:14.5px}
+
+.nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:10px;min-height:60px;position:relative}
+.nav .brand{font:600 19px/1 var(--serif);color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav .links{display:flex;gap:2px;margin-left:auto}
+.nav .links a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:500;padding:8px 12px;border-radius:6px;white-space:nowrap}
+.nav .links a:hover,.nav .links a.on{color:var(--ink);background:var(--soft)}
+.icon-btn{width:38px;height:38px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);display:grid;place-items:center;cursor:pointer;flex:none}
+.icon-btn svg{width:17px;height:17px}
 .sun{display:none}[data-theme="dark"] .sun{display:block}[data-theme="dark"] .moon{display:none}
 .menu{display:none}
 
-/* ---------- Hero ---------- */
-.hero{padding:150px 0 70px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px;
-  mask-image:radial-gradient(ellipse 70% 60% at 70% 40%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 70% 60% at 70% 40%,#000 20%,transparent 75%);opacity:.9}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:center}
-.tag{display:inline-flex;align-items:center;gap:10px;font:500 12.5px/1 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);
-  border:1px solid var(--line);background:var(--surface);padding:9px 14px;border-radius:999px}
-.tag .dot{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.2)}
-h1{font:800 clamp(52px,8.4vw,112px)/.92 var(--display);letter-spacing:-.045em;margin:22px 0 22px}
-h1 span{display:block;color:transparent;-webkit-text-stroke:1.6px var(--ink)}
-.lede{font-size:clamp(18px,1.6vw,21px);line-height:1.55;color:var(--muted);max-width:34em;margin:0 0 30px}
-.lede b{color:var(--ink);font-weight:600}
-.cta{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;
-  border:1px solid var(--line);background:var(--surface);transition:transform .2s,box-shadow .2s,background .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
-.btn svg{width:16px;height:16px}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.btn.dark{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+/* ---------- Layout ---------- */
+.layout{display:grid;grid-template-columns:var(--side) 1fr;gap:56px;padding-top:44px;padding-bottom:40px}
 
-.pcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--shadow);max-width:400px;width:100%;justify-self:end}
-.pc-top{padding-bottom:18px;border-bottom:1px solid var(--line)}
-.name-row{display:flex;align-items:center;gap:clamp(16px,2.4vw,30px);margin:22px 0}
-.name-row h1{margin:0}
-.avatar{flex:none;width:clamp(100px,13vw,185px);height:clamp(100px,13vw,185px);border-radius:50%;overflow:hidden;background:linear-gradient(160deg,var(--bg2),var(--line));border:3px solid var(--surface);box-shadow:0 0 0 1px var(--line)}
-.avatar img{width:100%;height:100%;object-fit:cover;object-position:center 15%}
-.pc-name{margin:0;font:700 21px/1.2 var(--display);letter-spacing:-.01em}
-.pc-role{margin:4px 0 0;color:var(--muted);font-size:14.5px}
-.pc-facts{margin:0}
-.pc-facts div{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14.5px;line-height:1.45}
-.pc-facts div:first-child{padding-top:0}
-.pc-facts div:last-child{border-bottom:0;padding-bottom:0}
-.pc-facts dt{font:500 11.5px/1.9 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.pc-facts dd{margin:0;font-weight:500}
+/* Sidebar profile */
+.side{position:sticky;top:92px;align-self:start}
+.photo{border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--soft);aspect-ratio:4/5;box-shadow:0 1px 2px rgba(0,0,0,.04),0 12px 30px rgba(28,34,48,.08)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.side h1{font:700 30px/1.15 var(--serif);margin:22px 0 6px;letter-spacing:-.01em}
+.side .title{margin:0;font-weight:600;color:var(--crimson);font-size:15px}
+.side .dept{margin:4px 0 0;color:var(--muted);font-size:14.5px;line-height:1.5}
+.side hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+.info{list-style:none;margin:0;padding:0;font-size:14.5px}
+.info li{display:flex;gap:12px;align-items:flex-start;padding:6px 0;line-height:1.5}
+.info svg{width:17px;height:17px;flex:none;margin-top:3px;color:var(--navy)}
+.info a{color:var(--ink);text-decoration:none}
+.info a:hover{color:var(--crimson);text-decoration:underline}
+.honours{display:flex;flex-wrap:wrap;gap:6px}
+.honours span{font-size:12.5px;font-weight:500;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--muted)}
+.honours span.award{border-color:color-mix(in srgb,var(--gold) 55%,transparent);color:var(--ink);background:color-mix(in srgb,var(--gold) 12%,var(--paper))}
 
-/* ---------- Stats ---------- */
-.stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:var(--r);background:var(--surface);margin-top:64px;overflow:hidden}
-.stat{padding:24px 26px;border-left:1px solid var(--line)}
-.stat:first-child{border-left:0}
-.stat b{display:block;font:800 40px/1 var(--display);letter-spacing:-.03em}
-.stat b em{font-style:normal;color:var(--accent)}
-.stat span{font-size:14px;color:var(--muted)}
+/* Main content */
+.content section{padding:0 0 56px}
+.content section + section{border-top:1px solid var(--line);padding-top:48px}
+h2{font:700 28px/1.2 var(--serif);margin:0 0 22px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+h2 small{font:500 13px/1 var(--sans);color:var(--muted)}
+h3{font:600 19px/1.3 var(--serif);margin:30px 0 14px}
+.content p{margin:0 0 14px}
+.lead{font:400 20px/1.6 var(--serif)}
 
-/* ---------- Sections ---------- */
-section{padding:84px 0}
-.sec-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:34px;flex-wrap:wrap}
-.eyebrow{font:500 12.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);display:flex;gap:10px;align-items:center}
-.eyebrow::before{content:"";width:22px;height:1.5px;background:currentColor}
-h2{font:800 clamp(36px,4.6vw,58px)/1 var(--display);letter-spacing:-.035em;margin:12px 0 0}
-.sec-head p{max-width:30em;color:var(--muted);margin:0}
+.positions{list-style:none;margin:8px 0 0;padding:0;border-left:2px solid var(--line)}
+.positions li{position:relative;padding:4px 0 14px 22px;line-height:1.5}
+.positions li:last-child{padding-bottom:4px}
+.positions li::before{content:"";position:absolute;left:-6px;top:11px;width:10px;height:10px;border-radius:50%;background:var(--paper);border:2px solid var(--navy)}
+.positions li:first-child::before{background:var(--navy)}
+.positions .yrs{display:inline-block;min-width:118px;font-size:13.5px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
 
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:30px}
-
-/* About bento */
-.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
-.bio{grid-column:span 4}
-.bio p{margin:0 0 14px;font-size:17px}
-.bio p:last-child{margin:0}
-.bio p:first-child::first-letter{font:800 58px/.8 var(--display);float:left;margin:8px 10px 0 0;color:var(--accent)}
-.career{--cb:var(--ink);grid-column:span 2;grid-row:span 2;background:var(--cb);color:var(--bg);border-color:var(--cb)}
-[data-theme="dark"] .career{--cb:#1c222b;color:var(--ink);border-color:var(--line)}
-.career h3,.interests h3{font:700 20px/1.2 var(--display);margin:0 0 20px;letter-spacing:-.01em}
-.tl{list-style:none;margin:0;padding:0;position:relative}
-.tl::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1.5px;background:color-mix(in srgb,currentColor 22%,transparent)}
-.tl li{position:relative;padding:0 0 20px 26px;font-size:14.5px;line-height:1.45}
-.tl li:last-child{padding-bottom:0}
-.tl li::before{content:"";position:absolute;left:0;top:5px;width:12px;height:12px;border-radius:50%;background:var(--cb);border:2px solid var(--accent)}
-.tl li:first-child::before{background:var(--accent)}
-.tl time{display:block;font:500 12px/1.4 var(--mono);color:var(--accent);letter-spacing:.04em;margin-bottom:3px}
-.tl small{opacity:.7}
-.interests{grid-column:span 4}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{display:flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-weight:600;font-size:15px}
-.chip i{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff}
-.chip svg{width:16px;height:16px}
-.small-note{margin:18px 0 0;color:var(--muted);font-size:14.5px}
-.small-note a{color:var(--ink);font-weight:600;text-underline-offset:3px;text-decoration-color:var(--accent)}
+.interests{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.interests li{display:flex;gap:12px;align-items:center;padding:14px 16px;background:var(--paper);border:1px solid var(--line);border-radius:10px;font-weight:500;transition:border-color .2s,transform .2s}
+.interests li:hover{border-color:var(--navy);transform:translateY(-2px)}
+.interests svg{width:20px;height:20px;color:var(--navy);flex:none}
 
 /* Publications */
-.pub-bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:22px;position:sticky;top:84px;z-index:5;padding:10px;border-radius:999px;
-  background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line)}
-.seg{display:flex;background:var(--bg2);border-radius:999px;padding:4px}
-.seg button{all:unset;cursor:pointer;padding:9px 16px;border-radius:999px;font-weight:600;font-size:14px;color:var(--muted);display:flex;gap:8px;align-items:center}
-.seg button span{font:500 12px/1 var(--mono);padding:3px 7px;border-radius:999px;background:var(--line);color:var(--ink)}
-.seg button[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
-.seg button[aria-selected="true"] span{background:var(--accent);color:#fff}
-.seg button:focus-visible{outline:2px solid var(--accent)}
-.search{flex:1;min-width:200px;display:flex;align-items:center;gap:10px;padding:0 16px;height:44px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
-.search svg{width:17px;height:17px;color:var(--muted);flex:none}
-.search input{all:unset;flex:1;font-size:15px;color:var(--ink)}
-.search input::placeholder{color:var(--muted)}
-.result-n{font:500 13px/1 var(--mono);color:var(--muted);padding-right:10px}
-.pubs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.pub{display:grid;grid-template-columns:90px 1fr;gap:20px;padding:22px 8px;border-bottom:1px solid var(--line);transition:background .2s}
-.pub:hover{background:var(--surface)}
-.pub-y{font:500 14px/1.5 var(--mono);color:var(--muted);padding-top:2px}
-.pub.first .pub-y{color:var(--accent)}
+.pub-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:8px}
+.seg{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--paper)}
+.seg button{all:unset;cursor:pointer;padding:9px 16px;font-size:14px;font-weight:500;color:var(--muted)}
+.seg button + button{border-left:1px solid var(--line)}
+.seg button[aria-selected="true"]{background:var(--navy);color:#fff}
+[data-theme="dark"] .seg button[aria-selected="true"]{color:#0b1a2e}
+.seg button:focus-visible{outline:2px solid var(--crimson);outline-offset:-2px}
+.search{flex:1;min-width:220px;display:flex;align-items:center;gap:10px;padding:0 14px;height:40px;border:1px solid var(--line);border-radius:8px;background:var(--paper)}
+.search svg{width:16px;height:16px;color:var(--muted);flex:none}
+.search input{all:unset;flex:1;font-size:14.5px;color:var(--ink)}
+.result-n{font-size:13px;color:var(--muted)}
+.pubs{list-style:none;margin:0;padding:0}
+.pub{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.pub-y{font:600 15px/1.6 var(--serif);color:var(--crimson)}
 .pub:not(.first) .pub-y{visibility:hidden}
-.pub h4{margin:0 0 6px;font:600 18px/1.4 var(--display);letter-spacing:-.005em}
+.pub h4{margin:0 0 3px;font:600 17px/1.45 var(--serif)}
 .pub p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.55}
 .pub .me{color:var(--ink);font-weight:600}
 .pub .ve{font-style:italic}
-.badge{display:inline-block;vertical-align:3px;margin-left:10px;font:500 11px/1 var(--mono);letter-spacing:.04em;text-transform:uppercase;padding:5px 8px;border-radius:999px;background:var(--teal-soft);color:var(--teal)}
-.empty{display:none;padding:40px 0;text-align:center;color:var(--muted)}
-mark{background:var(--accent-soft);color:inherit;border-radius:3px;padding:0 1px}
+.badge{display:inline-block;vertical-align:2px;margin-left:8px;font:600 10.5px/1 var(--sans);letter-spacing:.05em;text-transform:uppercase;padding:4px 7px;border-radius:4px;background:color-mix(in srgb,var(--gold) 18%,transparent);color:var(--ink)}
+.empty{display:none;padding:30px 0;color:var(--muted)}
+mark{background:color-mix(in srgb,var(--gold) 35%,transparent);color:inherit;padding:0 1px;border-radius:2px}
+.cite-note{font-size:14px;color:var(--muted);margin-top:14px}
 
 /* Teaching */
-.terms{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.term{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .25s,border-color .25s}
-.term:hover{transform:translateY(-4px);border-color:var(--accent)}
-.term h4{margin:0 0 12px;font:500 12.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
-.term ul{margin:0;padding:0;list-style:none}
-.term li{font-weight:600;font-size:15px;line-height:1.4;padding:6px 0;border-top:1px dashed var(--line)}
-.term li:first-child{border-top:0;padding-top:0}
+.terms{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.term{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.term h4{margin:0 0 8px;font:600 15px/1.3 var(--serif);color:var(--crimson)}
+.term ul{margin:0;padding:0 0 0 18px;font-size:14.5px;line-height:1.55}
+.term li{margin:2px 0}
 
 /* Talks */
-.talks{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}
-.talks li{break-inside:avoid;display:flex;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
-.t-y{font:500 13.5px/1.6 var(--mono);color:var(--accent);flex:none;width:44px}
-.t-n{font-size:15px}
+.talks{list-style:none;margin:0;padding:0}
+.talks li{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.t-y{font:600 15px/1.6 var(--serif);color:var(--crimson)}
 
 /* Lab */
-.lab{position:relative;overflow:hidden;display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center;padding:48px;border-radius:28px;
-  background:linear-gradient(120deg,var(--teal) 0%,#0b3b5c 100%);color:#fff;border:0;text-decoration:none}
-.lab h3{font:800 clamp(28px,3.4vw,42px)/1.05 var(--display);letter-spacing:-.03em;margin:12px 0 14px}
-.lab p{margin:0 0 24px;opacity:.85;max-width:34em}
-.lab .eyebrow{color:#a7f3e8}
-.lab .go{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#0b3b5c;padding:13px 20px;border-radius:999px;font-weight:700;transition:gap .2s}
-.lab:hover .go{gap:16px}
-.lab .go svg{width:16px;height:16px}
-.lab svg.net{width:100%;max-width:300px;justify-self:end;opacity:.9}
+.lab{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:22px 26px;border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:10px;background:var(--paper)}
+.lab h4{margin:0 0 4px;font:600 18px/1.35 var(--serif)}
+.lab p{margin:0!important;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:8px;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;font-size:14.5px;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--crimson);color:#fff}
+[data-theme="dark"] .btn{color:#0b1a2e}
+.btn svg{width:15px;height:15px}
 
 /* Contact */
-.contact{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
-.contact .card h3{font:500 12.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
-.contact .big{font:700 clamp(24px,2.6vw,32px)/1.15 var(--display);letter-spacing:-.02em;margin:0}
-.contact p{margin:0}
-.contact a{text-underline-offset:3px;text-decoration-color:var(--accent)}
-.links-list{list-style:none;margin:0;padding:0}
-.links-list li{border-top:1px solid var(--line)}
-.links-list li:first-child{border-top:0}
-.links-list a{display:flex;justify-content:space-between;padding:9px 0;text-decoration:none;font-weight:600}
-.links-list a:hover{color:var(--accent)}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.contact div{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.contact h4{margin:0 0 6px;font:600 12px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.contact p{margin:0!important;font-size:15px}
 
-footer{padding:40px 0 50px;color:var(--muted);font-size:14px}
-.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
-.foot a{color:var(--ink);text-underline-offset:3px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
-/* Reveal */
-.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv{opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease}
 .rv.in{opacity:1;transform:none}
 
-/* ---------- Responsive ---------- */
-@media (max-width:1020px){
-  .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:10px;box-shadow:var(--shadow)}
-  .links.open{display:flex}
-  .links a{padding:12px 16px}
-  .nav-in{position:relative}
+@media (max-width:980px){
+  .layout{grid-template-columns:1fr;gap:36px;padding-top:28px}
+  .side{position:static;display:grid;grid-template-columns:170px 1fr;gap:0 26px;align-items:start}
+  .side .photo{grid-row:span 6}
+  .side h1{margin-top:0}
+  .side hr{display:none}
+  .side .info,.side .honours{grid-column:2;margin-top:14px}
+  .nav .links{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--paper);border-bottom:1px solid var(--line);padding:8px 20px 14px}
+  .nav .links.open{display:flex}
   .menu{display:grid}
   #theme{margin-left:auto}
-  .hero-grid{grid-template-columns:1fr}
-  .pcard{justify-self:stretch;max-width:none}
-  .bio,.interests,.career{grid-column:span 6}
-  .career{grid-row:auto}
-  .terms{grid-template-columns:repeat(2,1fr)}
-  .contact{grid-template-columns:1fr}
-  .lab{grid-template-columns:1fr}
-  .lab svg.net{display:none}
 }
-@media (max-width:640px){
+@media (max-width:600px){
   .wrap{padding:0 18px}
-  .hero{padding-top:110px}
-  .stat{padding:18px 16px}
-  .stat b{font-size:30px}
-  .stat span{font-size:13px;line-height:1.35;display:block}
-  .pub{grid-template-columns:1fr;gap:4px}
+  .layout{padding-top:26px;padding-bottom:30px}
+  .uni-bar .uni{font-size:13px}
+  .uni-bar .wrap{padding-top:6px;padding-bottom:6px}
+  .uni-bar .right{display:none}
+  .side{display:block}
+  .side .photo{max-width:180px}
+  .side .info,.side .honours{margin-top:0}
+  .side hr{display:block}
+  .pub,.talks li{grid-template-columns:1fr;gap:2px}
   .pub:not(.first) .pub-y{display:none}
-  .talks{columns:1}
-  .terms{grid-template-columns:1fr}
-  .lab{padding:30px}
-  .pub-bar{border-radius:22px;top:76px}
-      section{padding:64px 0}
+  .positions .yrs{display:block}
+  h2{font-size:25px}
 }
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  html{scroll-behavior:auto}
-  .rv{opacity:1;transform:none}
-}
-@media print{
-  .nav,.pub-bar,  .hero{padding-top:20px}
-  .rv{opacity:1;transform:none}
-}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+@media print{.uni-bar,.nav,.pub-tools,#theme{display:none!important}.side{position:static}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
+<div class="uni-bar">
+  <div class="wrap">
+    <span class="uni">Department of Computer Science and Engineering · South Asian University</span>
+    <span class="right"><a href="https://sau.int/" target="_blank" rel="noopener">sau.int ↗</a></span>
+  </div>
+</div>
+
 <header class="nav">
-  <div class="nav-in">
-    <a class="logo" href="#top"><i></i>Amit Banerjee</a>
+  <div class="wrap">
+    <a class="brand" href="#top">Amit Banerjee</a>
     <nav class="links" id="links" aria-label="Main">
       <a href="#about">About</a>
+      <a href="#research">Research</a>
       <a href="#publications">Publications</a>
       <a href="#teaching">Teaching</a>
-      <a href="#talks">Talks</a>
+      <a href="#talks">Conferences</a>
       <a href="#contact">Contact</a>
-      <a class="lab" href="https://people.sau.int/~abanerjee/dss-lab.html">DSS Lab ↗</a>
+      <a href="https://people.sau.int/~abanerjee/dss-lab.html">DSS Lab ↗</a>
     </nav>
     <button class="icon-btn" id="theme" type="button" aria-label="Toggle dark mode">
       <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
@@ -283,111 +225,99 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:14px}
   </div>
 </header>
 
-<main id="main">
-<!-- ================= HERO ================= -->
-<section class="hero" id="top">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <span class="tag"><span class="dot"></span>Associate Professor · CSE · South Asian University</span>
-        <div class="name-row">
-          <picture class="avatar">
-            <source srcset="images/amit-banerjee-256.webp" type="image/webp">
-            <img src="images/amit-banerjee-256.png" width="256" height="256" alt="Portrait of Amit Banerjee">
-          </picture>
-          <h1>Amit<span>Banerjee</span></h1>
+<div class="wrap layout" id="top">
+
+  <!-- ================= PROFILE SIDEBAR ================= -->
+  <aside class="side" aria-label="Profile">
+    <div class="photo">
+      <picture>
+        <source srcset="images/amit-banerjee-portrait.webp" type="image/webp">
+        <img src="images/amit-banerjee-portrait.jpg" width="400" height="500" alt="Portrait of Dr. Amit Banerjee">
+      </picture>
+    </div>
+    <h1>Dr. Amit Banerjee</h1>
+    <p class="title">Associate Professor</p>
+    <p class="dept">Department of Computer Science and Engineering<br>South Asian University, New Delhi</p>
+    <hr>
+    <ul class="info">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>amit (at) cs.sau.ac.in</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><span>Rajpur Road, Maidan Garhi, New Delhi 110068, India</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-5.5"/></svg><a href="https://scholar.google.com/citations?user=LORErKcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar ↗</a></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.3 11 16.7 6M7.3 13l9.4 5"/></svg><a href="https://people.sau.int/~abanerjee/dss-lab.html">DSS Laboratory ↗</a></li>
+    </ul>
+    <hr>
+    <div class="honours">
+      <span class="award">★ IETE Brig. M. L. Anand Award 2025</span>
+      <span>IETE Fellow</span>
+      <span>IEEE Senior Member</span>
+      <span>ACM Member</span>
+    </div>
+  </aside>
+
+  <!-- ================= MAIN ================= -->
+  <main class="content" id="main">
+
+    <section id="about">
+      <h2>About</h2>
+      <p class="lead">Associate Professor in the Department of Computer Science and Engineering at South Asian University (SAU), an international university established by all SAARC Member States.</p>
+      <p>Dr. Banerjee received his Ph.D. in Computer Science from National Tsing-Hua University, Hsinchu, Taiwan, in 2009, followed by two years of research experience at the SoC Technology Center, Industrial Technology Research Institute (ITRI), Taiwan. Since 2011, he has been with the Department of Computer Science, South Asian University, New Delhi.</p>
+      <p>His research contributions have been widely published in leading peer-reviewed journals and international conferences. He actively engages in scholarly service as a reviewer for reputed journals and as a member of technical program committees of international conferences. Dr. Banerjee is a recipient of the 2025 IETE Brig. M. L. Anand Award and holds professional memberships as an IEEE Senior Member and a member of the ACM.</p>
+
+      <h3>Academic appointments and education</h3>
+      <ul class="positions">
+        <li><span class="yrs">2024 – present</span><strong>Associate Professor</strong>, South Asian University, New Delhi</li>
+        <li><span class="yrs">2020 – 2024</span><strong>Assistant Professor (SG)</strong>, South Asian University, New Delhi</li>
+        <li><span class="yrs">2011 – 2020</span><strong>Assistant Professor</strong>, South Asian University, New Delhi</li>
+        <li><span class="yrs">2009 – 2011</span><strong>SoC Technology Center</strong>, Industrial Technology Research Institute (ITRI), Taiwan</li>
+        <li><span class="yrs">2009</span><strong>Ph.D. in Computer Science</strong>, National Tsing-Hua University, Hsinchu, Taiwan</li>
+      </ul>
+
+      <h3>Honours and memberships</h3>
+      <ul class="positions">
+        <li><span class="yrs">2025</span><strong>IETE Brig. M. L. Anand Award</strong></li>
+        <li><span class="yrs">Fellow</span><strong>IETE</strong>, Institution of Electronics and Telecommunication Engineers</li>
+        <li><span class="yrs">Senior Member</span><strong>IEEE</strong></li>
+        <li><span class="yrs">Member</span><strong>ACM</strong></li>
+      </ul>
+    </section>
+
+    <section id="research">
+      <h2>Research Interests</h2>
+      <ul class="interests rv">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.3 11 16.7 6M7.3 13l9.4 5"/></svg>Distributed Systems</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2 20 6.5v9L12 20l-8-4.5v-9L12 2Z"/><path d="M12 11 20 6.5M12 11 4 6.5M12 11v9"/></svg>Blockchain Technology</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg>Software Defined Networks</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9H7Z"/></svg>Cloud and Edge Computing</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0M8 15.5a6 6 0 0 1 8 0"/><circle cx="12" cy="19" r="1.5" fill="currentColor"/></svg>Internet-of-Things</li>
+      </ul>
+      <h3>Research group</h3>
+      <div class="lab rv">
+        <div>
+          <h4>Laboratory for Distributed Systems and Services (DSS)</h4>
+          <p>Projects, students and news of the research group.</p>
         </div>
-        <p class="lede">I work on <b>distributed systems</b>, <b>blockchain</b>, <b>software-defined networks</b>, <b>cloud and edge computing</b> and the <b>Internet of Things</b> at South Asian University, New Delhi.</p>
-        <div class="cta">
-          <a class="btn primary" href="#publications">Publications
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="btn" href="https://scholar.google.com/citations?user=LORErKcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
-          <a class="btn dark" href="https://people.sau.int/~abanerjee/dss-lab.html">DSS Lab ↗</a>
-        </div>
+        <a class="btn" href="https://people.sau.int/~abanerjee/dss-lab.html">Visit the DSS Lab
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-      <aside class="pcard" aria-label="Profile">
-        <dl class="pc-facts">
-          <div><dt>Department</dt><dd>Computer Science and Engineering</dd></div>
-          <div><dt>Institution</dt><dd>South Asian University, New Delhi</dd></div>
-          <div><dt>Award</dt><dd>IETE Brig. M. L. Anand Award, 2025</dd></div>
-          <div><dt>Memberships</dt><dd>IEEE Senior Member · ACM Member</dd></div>
-          <div><dt>Email</dt><dd>amit (at) cs.sau.ac.in</dd></div>
-        </dl>
-      </aside>
-    </div>
+    </section>
 
-    <div class="stats rv">
-      <div class="stat"><b data-count="19">19</b><span>Journal articles</span></div>
-      <div class="stat"><b data-count="30">30</b><span>Conference papers</span></div>
-      <div class="stat"><b>2011<em>→</em></b><span>Faculty at SAU</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= ABOUT ================= -->
-<section id="about">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="eyebrow">01 · About</div><h2>Biography</h2></div>
-    </div>
-    <div class="bento">
-      <article class="card bio rv">
-        <p><strong>Amit Banerjee</strong> is an Associate Professor in the Department of Computer Science and Engineering at South Asian University (SAU), an international university established by all SAARC Member States.</p>
-        <p>He received his Ph.D. in Computer Science from National Tsing-Hua University, Hsinchu, Taiwan, in 2009, followed by two years of research experience at the SoC Technology Center, Industrial Technology Research Institute (ITRI), Taiwan. Since 2011, he has been with the Department of Computer Science, South Asian University, New Delhi.</p>
-        <p>His research contributions have been widely published in leading peer-reviewed journals and international conferences. He actively engages in scholarly service as a reviewer for reputed journals and as a member of technical program committees of international conferences. Dr Banerjee is a recipient of the 2025 IETE Brig. M. L. Anand Award and holds professional memberships as an IEEE senior member and a member of the ACM.</p>
-      </article>
-
-      <aside class="card career rv" aria-label="Career">
-        <h3>Career</h3>
-        <ol class="tl">
-          <li><time>2025</time>IETE Brig. M. L. Anand Award</li>
-          <li><time>2024 – present</time>Associate Professor<br><small>South Asian University, New Delhi</small></li>
-          <li><time>2020 – 2024</time>Assistant Professor (SG)<br><small>South Asian University, New Delhi</small></li>
-          <li><time>2011 – 2020</time>Assistant Professor<br><small>South Asian University, New Delhi</small></li>
-          <li><time>2009 – 2011</time>SoC Technology Center<br><small>Industrial Technology Research Institute (ITRI), Taiwan</small></li>
-          <li><time>2009</time>Ph.D. in Computer Science<br><small>National Tsing-Hua University, Hsinchu, Taiwan</small></li>
-        </ol>
-      </aside>
-
-      <article class="card interests rv">
-        <h3>Current research interests</h3>
-        <div class="chips">
-          <span class="chip" style="--c:#2563eb"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="5" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M7.3 11 16.7 6M7.3 13l9.4 5"/></svg></i>Distributed Systems</span>
-          <span class="chip" style="--c:#0f766e"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 2 20 6.5v9L12 20l-8-4.5v-9L12 2Z"/><path d="M12 11 20 6.5M12 11 4 6.5M12 11v9"/></svg></i>Blockchain Technology</span>
-          <span class="chip" style="--c:#7c3aed"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></i>Software Defined Networks</span>
-          <span class="chip" style="--c:#ea580c"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 18a4 4 0 0 1-.6-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9H7Z"/></svg></i>Cloud and Edge Computing</span>
-          <span class="chip" style="--c:#db2777"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0 1 14 0M8 15.5a6 6 0 0 1 8 0"/><circle cx="12" cy="19" r="1.5" fill="currentColor"/></svg></i>Internet-of-Things</span>
+    <!-- To add a paper: copy one <li class="pub"> line inside the right list and edit data-year,
+         data-text (lower-case words used by search), the title, authors and venue.
+         The page groups papers by year automatically. -->
+    <section id="publications">
+      <h2>Publications <small>19 journal articles · 30 conference papers</small></h2>
+      <div class="pub-tools">
+        <div class="seg" role="tablist" aria-label="Publication type">
+          <button role="tab" aria-selected="true" data-tab="j" id="tab-j" aria-controls="list-j">Journal articles</button>
+          <button role="tab" aria-selected="false" data-tab="c" id="tab-c" aria-controls="list-c">Conference papers</button>
         </div>
-        <p class="small-note">Research group: <a href="https://people.sau.int/~abanerjee/dss-lab.html">Laboratory for Distributed Systems and Services (DSS) ↗</a></p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ================= PUBLICATIONS ================= -->
-<!-- To add a paper: copy one <li class="pub"> line inside the right list, then edit data-year,
-     data-text (lower-case words used by search), the title, authors and venue.
-     The page groups papers by year automatically. -->
-<section id="publications">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="eyebrow">02 · Research output</div><h2>Publications</h2></div>
-      <p>Peer-reviewed journal and conference papers, newest first. Full citation metrics on <a href="https://scholar.google.com/citations?user=LORErKcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar ↗</a></p>
-    </div>
-
-    <div class="pub-bar">
-      <div class="seg" role="tablist" aria-label="Publication type">
-        <button role="tab" aria-selected="true" data-tab="j" id="tab-j" aria-controls="list-j">Journals <span>19</span></button>
-        <button role="tab" aria-selected="false" data-tab="c" id="tab-c" aria-controls="list-c">Conferences <span>30</span></button>
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <input type="search" id="q" placeholder="Search by title, co-author, venue or year" aria-label="Search publications">
+        </label>
+        <span class="result-n" id="rn" aria-live="polite"></span>
       </div>
-      <label class="search">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-        <input type="search" id="q" placeholder="Search title, co-author, venue or year…" aria-label="Search publications">
-      </label>
-      <span class="result-n" id="rn" aria-live="polite"></span>
-    </div>
-
-    <ol class="pubs" id="list-j" role="tabpanel" aria-labelledby="tab-j">
+      <ol class="pubs" id="list-j" role="tabpanel" aria-labelledby="tab-j">
 <li class="pub" data-year="2026" data-text="k. shukla, a. banerjee, and s. s. singh fuzzy-based diversified signed influence maximization on online social networks ieee transactions on computational social systems, 2026 2026 "><span class="pub-y">2026</span><div class="pub-b"><h4>Fuzzy-Based Diversified Signed Influence Maximization on Online Social Networks</h4><p class="au">K. Shukla, <b class="me">A. Banerjee</b>, and S. S. Singh</p><p class="ve"><em>IEEE Transactions on Computational Social Systems</em>, 2026</p></div></li>
 <li class="pub" data-year="2025" data-text="h. kafle and a. banerjee greedy asymmetric block construction with two-side verification for solving jigsaw puzzles ieice transactions on fundamentals of electronics, communications and computer sciences, 2025 2025 "><span class="pub-y">2025</span><div class="pub-b"><h4>Greedy Asymmetric Block Construction with Two-Side Verification for Solving Jigsaw Puzzles</h4><p class="au">H. Kafle and <b class="me">A. Banerjee</b></p><p class="ve"><em>IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences</em>, 2025</p></div></li>
 <li class="pub" data-year="2024" data-text="s. pandey and a. banerjee cardinality constraint non-uniform sampling for maximizing reconstruction accuracy of time-varying signals ieee transactions on information theory, vol. 70, issue 9, pp. 6746–6756, june 2024 2024 "><span class="pub-y">2024</span><div class="pub-b"><h4>Cardinality constraint non-uniform sampling for maximizing reconstruction accuracy of time-varying signals</h4><p class="au">S. Pandey and <b class="me">A. Banerjee</b></p><p class="ve"><em>IEEE Transactions on Information Theory</em>, vol. 70, issue 9, pp. 6746–6756, June 2024</p></div></li>
@@ -407,8 +337,8 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:14px}
 <li class="pub" data-year="2017" data-text="a. banerjee, m. hasan, m. a. rahman, and r. chapagain cloak: a stream cipher based encryption protocol for mobile cloud computing ieee access, vol. 5, pp. 17678–17691, august 2017 2017 "><span class="pub-y">2017</span><div class="pub-b"><h4>CLOAK: A stream cipher based encryption protocol for mobile cloud computing</h4><p class="au"><b class="me">A. Banerjee</b>, M. Hasan, M. A. Rahman, and R. Chapagain</p><p class="ve"><em>IEEE Access</em>, vol. 5, pp. 17678–17691, August 2017</p></div></li>
 <li class="pub" data-year="2010" data-text="h.-c. lee, a. banerjee, y.-m. fang, b.-j. lee, and c.-t. king design of a multi-functional wireless sensor for in-situ monitoring of debris flows ieee transactions on instrumentation and measurement, vol. 59(11), pp. 2958–2967, november 2010 2010 "><span class="pub-y">2010</span><div class="pub-b"><h4>Design of a multi-functional wireless sensor for in-situ monitoring of debris flows</h4><p class="au">H.-C. Lee, <b class="me">A. Banerjee</b>, Y.-M. Fang, B.-J. Lee, and C.-T. King</p><p class="ve"><em>IEEE Transactions on Instrumentation and Measurement</em>, vol. 59(11), pp. 2958–2967, November 2010</p></div></li>
 <li class="pub" data-year="2009" data-text="a. banerjee and c.-t. king building ring-like overlays on wireless ad hoc and sensor networks ieee transactions on parallel and distributed systems, vol. 20(11), pp. 1553–1566, november 2009 2009 "><span class="pub-y">2009</span><div class="pub-b"><h4>Building ring-like overlays on wireless ad hoc and sensor networks</h4><p class="au"><b class="me">A. Banerjee</b> and C.-T. King</p><p class="ve"><em>IEEE Transactions on Parallel and Distributed Systems</em>, vol. 20(11), pp. 1553–1566, November 2009</p></div></li>
-    </ol>
-    <ol class="pubs" id="list-c" role="tabpanel" aria-labelledby="tab-c" hidden>
+      </ol>
+      <ol class="pubs" id="list-c" role="tabpanel" aria-labelledby="tab-c" hidden>
 <li class="pub" data-year="2027" data-text="arupriya, d. nadig, b. c. chatterjee, and a. banerjee sefa: selective flowlet absorption using p4 switches for controller load balancing in sdns proc. 41st international conference on information networking (icoin&#x27;2027), nha trang, vietnam, january 13–15, 2027 2027 accepted"><span class="pub-y">2027</span><div class="pub-b"><h4>SeFA: Selective Flowlet Absorption Using P4 Switches for Controller Load Balancing in SDNs<span class="badge">Accepted</span></h4><p class="au">Arupriya, D. Nadig, B. C. Chatterjee, and <b class="me">A. Banerjee</b></p><p class="ve"><i>Proc. 41st International Conference on Information Networking (ICOIN'2027)</i>, Nha Trang, Vietnam, January 13–15, 2027</p></div></li>
 <li class="pub" data-year="2026" data-text="arupriya, d. nadig, b. c. chatterjee, and a. banerjee glow: a p4-assisted approach for global load-aware switch migration in multi-controller software defined networks proc. ieee international symposium on advanced networks and telecommunication systems (ants&#x27;2026), roorkee, india, 17 - 20 december 2026 2026 accepted"><span class="pub-y">2026</span><div class="pub-b"><h4>GLOW: A P4-Assisted Approach for Global Load-Aware Switch Migration in Multi-Controller Software Defined Networks<span class="badge">Accepted</span></h4><p class="au">Arupriya, D. Nadig, B. C. Chatterjee, and <b class="me">A. Banerjee</b></p><p class="ve"><i>Proc. IEEE International Symposium on Advanced Networks and Telecommunication Systems (ANTS'2026)</i>, Roorkee, India, 17 - 20 December 2026</p></div></li>
 <li class="pub" data-year="2026" data-text="m. mondal and a. banerjee ppnf: privacy-preserving notary framework using zero-knowledge proof for secure cross-chain data sharing proc. ieee international symposium on advanced networks and telecommunication systems (ants&#x27;2026), roorkee, india, 17 - 20 december 2026 2026 accepted"><span class="pub-y">2026</span><div class="pub-b"><h4>PPNF: Privacy-Preserving Notary Framework Using Zero-Knowledge Proof for Secure Cross-Chain Data Sharing<span class="badge">Accepted</span></h4><p class="au">M. Mondal and <b class="me">A. Banerjee</b></p><p class="ve"><i>Proc. IEEE International Symposium on Advanced Networks and Telecommunication Systems (ANTS'2026)</i>, Roorkee, India, 17 - 20 December 2026</p></div></li>
@@ -439,19 +369,14 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:14px}
 <li class="pub" data-year="2005" data-text="j. y. lee, h. c. hsiao, c. t. king, and a. banerjee canal: a distributed service composition system using mobile agents proc. international conference on information technology: research and education (itre), hsinchu, taiwan, 2005 2005 "><span class="pub-y">2005</span><div class="pub-b"><h4>Canal: A Distributed Service Composition System Using Mobile Agents</h4><p class="au">J. Y. Lee, H. C. Hsiao, C. T. King, and <b class="me">A. Banerjee</b></p><p class="ve"><i>Proc. International Conference on Information Technology: Research and Education (ITRE)</i>, Hsinchu, Taiwan, 2005</p></div></li>
 <li class="pub" data-year="2005" data-text="a. banerjee, c. t. king, and h. c. hsiao embedding a cluster-based overlay mesh in mobile ad hoc networks without cluster heads proc. international conference on parallel processing (icpp), oslo, norway, 2005 2005 "><span class="pub-y">2005</span><div class="pub-b"><h4>Embedding a Cluster-Based Overlay Mesh in Mobile Ad Hoc Networks Without Cluster Heads</h4><p class="au"><b class="me">A. Banerjee</b>, C. T. King, and H. C. Hsiao</p><p class="ve"><i>Proc. International Conference on Parallel Processing (ICPP)</i>, Oslo, Norway, 2005</p></div></li>
 <li class="pub" data-year="2004" data-text="h. c. hsiao, p. s. huang, a. banerjee, and c. t. king taking advantage of the overlay geometrical structures for mobile agent communications proc. ieee international parallel and distributed processing symposium (ipdps), santa fe, nm, usa, 2004 2004 "><span class="pub-y">2004</span><div class="pub-b"><h4>Taking Advantage of the Overlay Geometrical Structures for Mobile Agent Communications</h4><p class="au">H. C. Hsiao, P. S. Huang, <b class="me">A. Banerjee</b>, and C. T. King</p><p class="ve"><i>Proc. IEEE International Parallel and Distributed Processing Symposium (IPDPS)</i>, Santa Fe, NM, USA, 2004</p></div></li>
-    </ol>
-    <p class="empty" id="empty">No papers match your search.</p>
-  </div>
-</section>
+      </ol>
+      <p class="empty" id="empty">No papers match your search.</p>
+      <p class="cite-note">For citation metrics, see <a href="https://scholar.google.com/citations?user=LORErKcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>.</p>
+    </section>
 
-<!-- ================= TEACHING ================= -->
-<section id="teaching">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="eyebrow">03 · Classroom</div><h2>Teaching</h2></div>
-      <p>Courses taught in the Department of Computer Science and Engineering, South Asian University.</p>
-    </div>
-    <div class="terms rv">
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <div class="terms rv">
 <article class="term"><h4>Monsoon 2026</h4><ul><li>Advanced Data Structures and Algorithms</li><li>Design and Analysis of Algorithms</li></ul></article>
 <article class="term"><h4>Winter 2026</h4><ul><li>Computer Networks</li><li>Cryptography and Network Security</li></ul></article>
 <article class="term"><h4>Monsoon 2025</h4><ul><li>Advanced Data Structures and Algorithms</li><li>Fundamentals of Computer Programming</li></ul></article>
@@ -460,18 +385,12 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:14px}
 <article class="term"><h4>Winter 2024</h4><ul><li>Design and Analysis of Algorithms</li><li>Cryptography and Network Security</li></ul></article>
 <article class="term"><h4>Monsoon 2023</h4><ul><li>Advanced Data Structures and Algorithms</li><li>Programming and Data Structures</li></ul></article>
 <article class="term"><h4>Earlier</h4><ul><li>Computer Networks</li></ul></article>
-    </div>
-  </div>
-</section>
+      </div>
+    </section>
 
-<!-- ================= TALKS ================= -->
-<section id="talks">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="eyebrow">04 · On the road</div><h2>Conference participation</h2></div>
-      <p>Selected international conferences attended and presented at.</p>
-    </div>
-    <ol class="talks rv">
+    <section id="talks">
+      <h2>Selected Conference Participation</h2>
+      <ol class="talks rv">
 <li><span class="t-y">2026</span><span class="t-n">International Conference on Transparent Optical Networks (ICTON 2026), Prague, Czech Republic, July 12-16, 2026</span></li>
 <li><span class="t-y">2026</span><span class="t-n">International Conference on Computer Vision Theory and Applications (VISAPP 2026), Marbella, Spain, 9-11 March, 2026</span></li>
 <li><span class="t-y">2025</span><span class="t-n">International Conference on Parallel and Distributed Systems (ICPADS 2025), Hefei, China, 14–17 December 2025</span></li>
@@ -485,62 +404,23 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:14px}
 <li><span class="t-y">2006</span><span class="t-n">IEEE International Conference on Sensor Networks, Ubiquitous, and Trustworthy Computing (SUTC 2006), Taichung, Taiwan</span></li>
 <li><span class="t-y">2005</span><span class="t-n">International Conference on Parallel Processing (ICPP 2005), Oslo, Norway</span></li>
 <li><span class="t-y">2005</span><span class="t-n">International Conference on Information Technology: Research and Education (ITRE 2005), Hsinchu, Taiwan</span></li>
-    </ol>
-  </div>
-</section>
+      </ol>
+    </section>
 
-<!-- ================= LAB LINK ================= -->
-<section id="lab-link" style="padding-top:20px">
-  <div class="wrap">
-    <a class="lab rv" href="https://people.sau.int/~abanerjee/dss-lab.html">
-      <div>
-        <div class="eyebrow">Research group</div>
-        <h3>Laboratory for Distributed Systems and Services</h3>
-        <p>Projects, students and news from the DSS Lab live on the lab's own page.</p>
-        <span class="go">Visit the DSS Lab <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact">
+        <div><h4>Email</h4><p>amit (at) cs.sau.ac.in</p></div>
+        <div><h4>Address</h4><p>Department of Computer Science and Engineering, South Asian University, Rajpur Road, Maidan Garhi, New Delhi, Delhi 110068, India</p></div>
+        <div><h4>Links</h4><p><a href="https://scholar.google.com/citations?user=LORErKcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><br><a href="https://people.sau.int/~abanerjee/dss-lab.html">DSS Laboratory</a><br><a href="https://sau.int/" target="_blank" rel="noopener">South Asian University</a></p></div>
       </div>
-      <svg class="net" viewBox="0 0 200 160" fill="none" aria-hidden="true">
-        <g stroke="rgba(255,255,255,.45)" stroke-width="1.5">
-          <path d="M30 40 100 20 170 50 150 120 70 135 30 40Z"/><path d="M100 20 100 80 30 40M100 80 170 50M100 80 150 120M100 80 70 135"/>
-        </g>
-        <g fill="#fff"><circle cx="30" cy="40" r="7"/><circle cx="100" cy="20" r="7"/><circle cx="170" cy="50" r="7"/><circle cx="150" cy="120" r="7"/><circle cx="70" cy="135" r="7"/></g>
-        <circle cx="100" cy="80" r="12" fill="#ffb347"/>
-      </svg>
-    </a>
-  </div>
-</section>
-
-<!-- ================= CONTACT ================= -->
-<section id="contact">
-  <div class="wrap">
-    <div class="sec-head">
-      <div><div class="eyebrow">05 · Get in touch</div><h2>Contact</h2></div>
-    </div>
-    <div class="contact">
-      <div class="card rv">
-        <h3>Email</h3>
-        <p class="big">amit (at) cs.sau.ac.in</p>
-      </div>
-      <div class="card rv">
-        <h3>Office</h3>
-        <p>Department of Computer Science and Engineering<br>South Asian University, Rajpur Road, Maidan Garhi, New Delhi, Delhi 110068, India</p>
-      </div>
-      <div class="card rv">
-        <h3>Elsewhere</h3>
-        <ul class="links-list">
-          <li><a href="https://scholar.google.com/citations?user=LORErKcAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar <span>↗</span></a></li>
-          <li><a href="https://people.sau.int/~abanerjee/dss-lab.html">DSS Laboratory <span>↗</span></a></li>
-          <li><a href="https://sau.int/" target="_blank" rel="noopener">South Asian University <span>↗</span></a></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-</main>
+    </section>
+  </main>
+</div>
 
 <footer>
-  <div class="wrap foot">
-    <span>© <span id="yr">2026</span> Amit Banerjee · South Asian University, New Delhi</span>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Amit Banerjee · Department of Computer Science and Engineering, South Asian University</span>
     <a href="#top">Back to top ↑</a>
   </div>
 </footer>
@@ -548,15 +428,11 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:14px}
 <script>
 (function () {
   var root = document.documentElement;
-
-  // Theme toggle
   document.getElementById("theme").addEventListener("click", function () {
     var t = root.dataset.theme === "dark" ? "light" : "dark";
     root.dataset.theme = t;
     try { localStorage.setItem("ab-theme", t); } catch (e) {}
   });
-
-  // Mobile menu
   var menu = document.getElementById("menu"), links = document.getElementById("links");
   menu.addEventListener("click", function () {
     var open = links.classList.toggle("open");
@@ -565,31 +441,25 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:14px}
   links.addEventListener("click", function (e) {
     if (e.target.tagName === "A") { links.classList.remove("open"); menu.setAttribute("aria-expanded", "false"); }
   });
-
   document.getElementById("yr").textContent = new Date().getFullYear();
 
-  // Publications: tabs + search + year grouping
   var tabs = document.querySelectorAll(".seg button"), q = document.getElementById("q"),
       rn = document.getElementById("rn"), empty = document.getElementById("empty"), current = "j";
   var originals = new Map();
   document.querySelectorAll(".pub h4, .pub .au, .pub .ve").forEach(function (el) { originals.set(el, el.innerHTML); });
-
   function esc(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
   function highlight(el, term) {
     var html = originals.get(el);
     if (!term) { el.innerHTML = html; return; }
     var re = new RegExp("(" + esc(term) + ")", "ig");
-    el.innerHTML = html.split(/(<[^>]+>)/).map(function (part) {
-      return part.charAt(0) === "<" ? part : part.replace(re, "<mark>$1</mark>");
-    }).join("");
+    el.innerHTML = html.split(/(<[^>]+>)/).map(function (p) { return p.charAt(0) === "<" ? p : p.replace(re, "<mark>$1</mark>"); }).join("");
   }
   function apply() {
     var term = q.value.trim().toLowerCase(), list = document.getElementById("list-" + current), shown = 0, last = null;
     ["j", "c"].forEach(function (k) { document.getElementById("list-" + k).hidden = k !== current; });
     list.querySelectorAll(".pub").forEach(function (li) {
       var ok = !term || li.dataset.text.indexOf(term) !== -1;
-      li.hidden = !ok;
-      li.classList.remove("first");
+      li.hidden = !ok; li.classList.remove("first");
       if (ok) {
         shown++;
         if (li.dataset.year !== last) { li.classList.add("first"); last = li.dataset.year; }
@@ -608,23 +478,17 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:14px}
   q.addEventListener("input", apply);
   apply();
 
-  // Scroll spy
   var navLinks = document.querySelectorAll(".links a[href^='#']");
-  var secs = Array.prototype.map.call(navLinks, function (a) { return document.querySelector(a.getAttribute("href")); });
   if ("IntersectionObserver" in window) {
     var spy = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
-        if (en.isIntersecting) {
-          navLinks.forEach(function (a) { a.classList.toggle("on", a.getAttribute("href") === "#" + en.target.id); });
-        }
+        if (en.isIntersecting) navLinks.forEach(function (a) { a.classList.toggle("on", a.getAttribute("href") === "#" + en.target.id); });
       });
-    }, { rootMargin: "-45% 0px -50% 0px" });
-    secs.forEach(function (s) { if (s) spy.observe(s); });
-
-    // Reveal on scroll
+    }, { rootMargin: "-40% 0px -55% 0px" });
+    navLinks.forEach(function (a) { var s = document.querySelector(a.getAttribute("href")); if (s) spy.observe(s); });
     var rv = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); rv.unobserve(en.target); } });
-    }, { threshold: 0.08 });
+    }, { threshold: 0.06 });
     document.querySelectorAll(".rv").forEach(function (el) { rv.observe(el); });
   } else {
     document.querySelectorAll(".rv").forEach(function (el) { el.classList.add("in"); });
