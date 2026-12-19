@@ -68,7 +68,7 @@ img{max-width:100%;display:block}
 
 /* Sidebar profile */
 .side{position:sticky;top:92px;align-self:start}
-.photo{border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--soft);aspect-ratio:4/5;box-shadow:0 1px 2px rgba(0,0,0,.04),0 12px 30px rgba(28,34,48,.08)}
+.photo{width:75%;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--soft);aspect-ratio:4/5;box-shadow:0 1px 2px rgba(0,0,0,.04),0 12px 30px rgba(28,34,48,.08)}
 .photo img{width:100%;height:100%;object-fit:cover}
 .side h1{font:700 30px/1.15 var(--serif);margin:22px 0 6px;letter-spacing:-.01em}
 .side .title{margin:0;font-weight:600;color:var(--crimson);font-size:15px}
@@ -181,7 +181,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .uni-bar .wrap{padding-top:6px;padding-bottom:6px}
   .uni-bar .right{display:none}
   .side{display:block}
-  .side .photo{max-width:180px}
+  .side .photo{max-width:135px}
   .side .info,.side .honours{margin-top:0}
   .side hr{display:block}
   .pub,.talks li{grid-template-columns:1fr;gap:2px}
@@ -189,6 +189,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .positions .yrs{display:block}
   h2{font-size:25px}
 }
+
 @media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
 @media print{.uni-bar,.nav,.pub-tools,#theme{display:none!important}.side{position:static}.rv{opacity:1;transform:none}}
 </style>
